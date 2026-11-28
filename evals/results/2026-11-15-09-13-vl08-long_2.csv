@@ -1,0 +1,17 @@
+task,run,pass,acceptance,unit,typecheck,lint,migrations,exit,minutes,steps,tool_calls,sessions,compactions,tokens_input,tokens_output,tokens_reasoning,tokens_cache_read,tokens_cache_write,tokens_total,cost,session_id
+win-rate,1,true,1/1,true,true,true,true,exit 0,1.54,9,17,1,0,35994,1896,1804,171008,0,210702,0.0187,ses_e218443acffegotmMBHKWyeLOa
+win-rate,2,true,1/1,true,true,true,true,exit 0,1.59,10,15,1,0,35976,1495,1484,191872,0,230827,0.0182,ses_e2182ca0cffeeJCxWf1L9ZSip2
+rename-player,1,true,1/1,true,true,true,true,exit 0,5.24,16,20,1,0,90112,3161,10828,432384,0,536485,0.0560,ses_e21813d18ffeo04kp47u1zKvrB
+rename-player,2,true,1/1,true,true,true,true,exit 0,5.13,24,38,1,0,108311,5460,9410,729984,0,853165,0.0715,ses_e217c4920ffeMRk7DgAPhDYxU5
+season-standings,1,true,1/1,true,true,true,true,exit 0,7.61,29,62,1,0,187273,8485,16785,1130752,0,1343295,0.1179,ses_e21777d84ffeXGRb0VlXXcsiox
+season-standings,2,true,1/1,true,true,true,true,exit 0,8.66,35,62,1,1,207434,8790,24780,1442560,0,1683564,0.1482,ses_e21706368ffeXxIEk7Z8o1rVmm
+head-to-head,1,true,1/1,true,true,true,true,exit 0,5.35,31,47,1,0,121869,7621,11375,1313664,0,1454529,0.1032,ses_e21685c0cffeqtmIx2xRXOCWoA
+head-to-head,2,true,1/1,true,true,true,true,exit 0,5.66,33,57,1,0,130483,8836,10480,1416704,0,1566503,0.1089,ses_e21635a65ffeUBi3VK1Yji7oB7
+score-limit,1,true,1/1,true,true,true,true,exit 0,4.38,26,48,1,0,112259,7487,8094,913664,0,1041504,0.0803,ses_e215e0cf8ffek5Jp8xprDz2fgs
+score-limit,2,true,1/1,true,true,true,true,exit 0,5.88,40,56,1,0,207535,8137,13236,1608704,0,1837612,0.1315,ses_e2159f5bcffe9pVGgwZyCLin0P
+undo-last-match,1,true,1/1,true,true,true,true,exit 0,5.96,22,40,1,0,121366,7752,14600,867840,0,1011558,0.0927,ses_e215473d1ffeAjSpiQMXvaV01Q
+undo-last-match,2,true,1/1,true,true,true,true,exit 0,7.46,28,51,1,1,258808,14542,15732,996992,0,1286074,0.1330,ses_e214ee546ffeLElOwRFRy6jB72
+season-close,1,true,8/8,true,true,true,true,exit 0,6.88,27,46,1,0,116427,7365,12826,1064320,0,1200938,0.0952,ses_e2147f429ffeJwAN9rxjXlI1As
+season-close,2,true,8/8,true,true,true,true,exit 0,10.84,34,67,1,1,292354,11471,29165,1215232,0,1548222,0.1656,ses_e214180ecffez09CLIiGRx5PRR
+tournament-mode,1,true,10/10,true,true,true,true,exit 0,12.02,38,78,1,1,285145,19740,28744,1652736,0,1986365,0.1957,ses_e213768a4ffeIdi82OTdvbp818
+tournament-mode,2,true,10/10,true,true,true,true,exit 0,9.54,40,77,1,1,239198,15561,22153,1755904,0,2032816,0.1724,ses_e212c35edffeQiQDdXt3DJgmFw

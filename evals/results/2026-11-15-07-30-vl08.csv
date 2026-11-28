@@ -1,0 +1,17 @@
+task,run,pass,acceptance,unit,typecheck,lint,migrations,exit,minutes,steps,tool_calls,sessions,compactions,tokens_input,tokens_output,tokens_reasoning,tokens_cache_read,tokens_cache_write,tokens_total,cost,session_id
+win-rate,1,true,1/1,true,true,true,true,exit 0,2.20,14,23,1,0,44258,1898,2019,292352,0,340527,0.0249,ses_e21e2eb98ffeqHho03GgtoKQ5t
+win-rate,2,true,1/1,true,true,true,true,exit 0,1.96,13,22,1,0,41526,2339,1669,257280,0,302814,0.0234,ses_e21e0d248ffe6QQhg1WOVnkbQ8
+rename-player,1,true,1/1,true,true,true,true,exit 0,4.12,20,29,1,0,125716,3699,6544,535296,0,671255,0.0581,ses_e21def469ffeOnrKmViQdl6AhL
+rename-player,2,true,1/1,true,true,true,true,exit 0,2.84,17,27,1,0,52596,2645,3658,399744,0,458643,0.0347,ses_e21db1051ffe9Nu9PBno3W9VGX
+season-standings,1,false,0/1,true,true,true,true,exit 0,3.43,18,34,1,0,88480,3923,5028,457984,0,555415,0.0472,ses_e21d86132ffejPu8kkyc41KTZR
+season-standings,2,true,1/1,true,true,true,true,exit 0,6.06,25,50,1,0,111530,4478,10491,873472,0,999971,0.0776,ses_e21d51cdbffezfm3khGDzdnIei
+head-to-head,1,true,1/1,true,true,true,true,exit 0,4.00,22,33,1,0,100020,5251,5944,637312,0,748527,0.0599,ses_e21cf75bfffe0DdOZGLTbX7OiS
+head-to-head,2,true,1/1,true,true,true,true,exit 0,5.67,28,46,1,0,121216,7745,12602,1049088,0,1190651,0.0957,ses_e21cbb693ffe1uUQopiOQ7P0IW
+score-limit,1,true,1/1,true,true,true,true,exit 0,4.64,28,49,1,0,114260,6012,7972,961792,0,1090036,0.0794,ses_e21c65fecffeQSyupnepH7yKgc
+score-limit,2,true,1/1,true,true,true,true,exit 0,8.81,38,66,1,1,290845,10319,22817,1420800,0,1744781,0.1590,ses_e21c20b17ffe8bsCwaG9Frs2Yz
+undo-last-match,1,true,1/1,true,true,true,true,exit 0,5.90,25,34,1,0,112673,7167,8470,856192,0,984502,0.0783,ses_e21b9d7b6ffetu3H4vrqA8g8tl
+undo-last-match,2,true,1/1,true,true,true,true,exit 0,7.94,30,50,1,0,126441,8257,11305,1122560,0,1268563,0.0977,ses_e21b4569dffe24Id9BjUCLc5Nr
+season-close,1,true,8/8,true,true,true,true,exit 0,7.66,31,51,1,0,137478,7299,22428,1471232,0,1638437,0.1315,ses_e21acf844ffefIzmoR3USV1E01
+season-close,2,false,2/8,true,false,true,true,exit 0,16.18,40,54,1,1,260527,12718,35911,1610624,0,1919780,0.1907,ses_e21a5ce7effeV9Cfeq1AlANmJj
+tournament-mode,1,false,10/10,false,true,true,true,exit 0,10.22,40,67,1,1,221047,13581,29923,1802496,0,2067047,0.1823,ses_e2196dbf3ffexY7LVOXDN5eAGe
+tournament-mode,2,false,migration failed,false,true,true,false,exit 0,9.73,40,63,1,1,222336,18499,28937,1635584,0,1905356,0.1836,ses_e218d4175ffevPru75aIY2sE9X
